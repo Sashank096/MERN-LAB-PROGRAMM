@@ -6,4 +6,4 @@
 2. Ordered, Unordered, Nested & Definition Lists
 3. Webpage Redirection Using College Website
 4. LinkedIn Profile Hyperlink Using Images (My Profile & Friend's Profile)
-5.Student Details Using HTML Table
+5.Student Details Using HTML Table 
