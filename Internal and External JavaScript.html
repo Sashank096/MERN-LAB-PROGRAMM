@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internal and External JavaScript</title>
+
+    <script>
+        // Internal JavaScript
+        function internalMessage() {
+            alert("Hello! This is Internal JavaScript.");
+        }
+    </script>
+
+    <!-- External JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <h2>Demonstration of JavaScript</h2>
+
+    <button onclick="internalMessage()">
+        Internal JavaScript
+    </button>
+
+    <button onclick="externalMessage()">
+        External JavaScript
+    </button>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Output Methods</title>
+</head>
+
+<body>
+
+    <h2>Different Ways of Displaying Output</h2>
+
+    <button onclick="showAlert()">Alert Box</button>
+
+    <button onclick="showDocumentWrite()">Document Write</button>
+
+    <button onclick="showInnerHTML()">InnerHTML</button>
+
+    <button onclick="showConsole()">Console Log</button>
+
+    <button onclick="showConfirm()">Confirm Box</button>
+
+    <button onclick="showPrompt()">Prompt Box</button>
+
+    <p id="result"></p>
+
+    <script>
+        // 1. Alert Box
+        function showAlert() {
+            alert("Welcome to JavaScript!");
+        }
+
+        // 2. Document Write
+        function showDocumentWrite() {
+            document.write("Hello! Output using document.write().");
+        }
+
+        // 3. InnerHTML
+        function showInnerHTML() {
+            document.getElementById("result").innerHTML =
+                "Hello! Output using innerHTML.";
+        }
+
+        // 4. Console Log
+        function showConsole() {
+            console.log("Hello! Output using console.log().");
+            alert("Check the browser console (F12).");
+        }
+
+        // 5. Confirm Box
+        function showConfirm() {
+            let answer = confirm("Do you want to continue?");
+
+            document.getElementById("result").innerHTML =
+                answer ? "You clicked OK." : "You clicked Cancel.";
+        }
+
+        // 6. Prompt Box
+        function showPrompt() {
+            let name = prompt("Enter your name:");
+
+            document.getElementById("result").innerHTML =
+                name ? "Welcome " + name + "!" : "No name entered.";
+        }
+    </script>
+
+</body>
+</html>
